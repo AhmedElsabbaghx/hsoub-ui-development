@@ -5,16 +5,50 @@
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>صفحة شخصية</title>
   <meta name="description" content="صفحة شخصية قصيرة بالأعمال والروابط.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Aref+Ruqaa:wght@400;700&family=Noto+Naskh+Arabic:wght@400;600&display=swap">
   <link rel="stylesheet" href="../shared/base.css">
   <link rel="stylesheet" href="style.css">
 </head>
 <body>
-  <!-- TODO: header -->
-  <main>
-    <!-- TODO: intro -->
-    <!-- TODO: #work: three articles or more -->
-    <!-- TODO: .social: links -->
+  <header class="container">
+    <h1>ليلى سالم</h1>
+    <p class="lead">مصممة هويات وأغلفة كتب، أعمل من الإسكندرية.</p>
+    <p class="social">
+      <a href="mailto:layla@example.com">البريد</a>
+      <a href="https://example.com/portfolio">معرض الأعمال</a>
+    </p>
+  </header>
+
+  <main class="container">
+    <section id="work">
+      <h2>أعمال مختارة</h2>
+      <div class="work">
+        <article>
+          <div class="cover sea" aria-hidden="true"><span>رسائل البحر</span></div>
+          <h3>رسائل البحر</h3>
+          <p>غلاف رواية، من ثلاثة ألوان مطبوعة فقط.</p>
+        </article>
+        <article>
+          <div class="cover bread" aria-hidden="true"><span>فرن الحارة</span></div>
+          <h3>فرن الحارة</h3>
+          <p>هوية مخبز صغير: الشعار والأكياس ولافتة المحل.</p>
+        </article>
+        <article>
+          <div class="cover night" aria-hidden="true"><span>ليالي القراءة</span></div>
+          <h3>ليالي القراءة</h3>
+          <p>سلسلة ملصقات لنادٍ شهري للكتاب.</p>
+        </article>
+      </div>
+    </section>
+
+    <section class="about">
+      <h2>طريقة العمل</h2>
+      <p>أبدأ بقراءة النص أو زيارة المكان، ثم أقدم فكرتين مختلفتين، ونطوّر واحدة منهما معًا.</p>
+    </section>
   </main>
-  <!-- TODO: footer -->
+
+  <footer class="container">شخصية خيالية لغرض التدريب.</footer>
 </body>
 </html>

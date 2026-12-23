@@ -5,16 +5,51 @@
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>متجر ركن</title>
   <meta name="description" content="متجر تجريبي للأدوات المكتبية.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Tajawal:wght@400;500;700;800&display=swap">
   <link rel="stylesheet" href="css/main.css">
   <script type="module" src="js/main.js"></script>
 </head>
 <body>
-  <!-- TODO: header: logo, nav, search, cart link with the number of items -->
+  <header class="site-header">
+    <div class="container site-header__bar">
+      <a class="logo" href="index.html">ركن</a>
+      <nav aria-label="القائمة الرئيسية">
+        <a href="index.html" aria-current="page">الرئيسية</a>
+        <a href="search.html">البحث</a>
+        <a href="contact.html">تواصل معنا</a>
+      </nav>
+      <a class="cart-link" href="cart.html">العربة <span class="cart-link__count" id="cart-count">0</span></a>
+    </div>
+  </header>
+
   <main>
-    <!-- TODO: banner -->
-    <!-- TODO: #products: the product cards -->
-    <!-- TODO: categories -->
+    <section class="banner">
+      <div class="container banner__content">
+        <div>
+          <h1>مكتب مرتب يبدأ من التفاصيل الصغيرة</h1>
+          <p>دفاتر وأقلام وأدوات مكتب مختارة للدراسة والعمل.</p>
+          <a class="button" href="#products">تصفح المنتجات</a>
+        </div>
+        <img src="images/lamp.svg" alt="" width="300" height="300">
+      </div>
+    </section>
+
+    <section class="container page" id="products-section">
+      <div class="section-head">
+        <h2>المنتجات</h2>
+        <div class="filters" id="categories" role="group" aria-label="التصنيفات"></div>
+      </div>
+      <div class="product-grid" id="products"></div>
+    </section>
   </main>
-  <!-- TODO: footer -->
+
+  <footer class="site-footer">
+    <div class="container site-footer__bar">
+      <p>متجر ركن، متجر خيالي لغرض التدريب.</p>
+      <p>التوصيل 50 جنيهًا، ومجاني للطلبات من 500 جنيه.</p>
+    </div>
+  </footer>
 </body>
 </html>

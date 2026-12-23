@@ -1,15 +1,27 @@
-/* Shared by the five pages. Each page adds its own style.css. */
+/* Shared by the five pages. Each page adds its own colors and layout in style.css. */
 *, *::before, *::after { box-sizing: border-box; }
+
+html { scroll-behavior: smooth; }
 
 body {
   margin: 0;
-  font-family: system-ui, "Noto Sans Arabic", sans-serif;
-  line-height: 1.7;
+  font-family: var(--font, system-ui), system-ui, sans-serif;
+  line-height: 1.8;
+  color: var(--text);
+  background: var(--background);
 }
 
+h1, h2, h3, p, ul { margin: 0; }
+h1, h2 { line-height: 1.35; text-wrap: balance; }
 img { max-width: 100%; height: auto; }
+a { color: inherit; }
+:focus-visible { outline: 3px solid currentColor; outline-offset: 3px; }
 
 .container {
-  width: min(100% - 2rem, 70rem);
+  width: min(100% - 2.5rem, 68rem);
   margin-inline: auto;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html { scroll-behavior: auto; }
 }

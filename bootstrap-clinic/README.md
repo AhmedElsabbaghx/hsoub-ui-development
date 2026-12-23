@@ -3,11 +3,11 @@
 Practice project for the "CSS Frameworks" track: a dental clinic website with Bootstrap 5 (RTL),
 with a home page and a booking form. The clinic is fictional.
 
-**Status:** in progress; page skeletons and tests written, content, styles and scripts not finished yet.
+**Status:** done. Bookings are checked but not sent anywhere.
 
 ## Files
-- `PLAN.md` – what is planned.
 - `index.html` – navbar, cards, modal, accordion. `booking.html` – the booking form.
+- `css/theme.css` – the Arabic font.
 - `js/booking.js` – booking rules. `js/main.js` – form validation.
 - `test/` – components, form fields and booking rules.
 

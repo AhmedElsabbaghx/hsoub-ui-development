@@ -1,0 +1,55 @@
+@use "variables" as *;
+@use "mixins" as *;
+
+.cart {
+  display: grid;
+  gap: 2rem;
+
+  @include from(desktop) { grid-template-columns: 1fr 20rem; align-items: start; }
+}
+
+.line {
+  display: grid;
+  grid-template-columns: 4.5rem 1fr auto;
+  align-items: center;
+  gap: 0.5rem 1rem;
+  padding-block: 1rem;
+  border-bottom: 1px solid $color-border;
+
+  &__name a { font-weight: 700; color: inherit; }
+
+  // Small screens: name and total on the first row, quantity and delete on the second.
+  img { grid-row: 1 / span 2; }
+  &__total { grid-column: 3; grid-row: 1; }
+  input { grid-column: 2; grid-row: 2; }
+  .link-button { grid-column: 3; grid-row: 2; }
+
+  @include from(tablet) {
+    grid-template-columns: 5.5rem 1fr auto 7rem auto;
+
+    img, input, .link-button, &__total { grid-column: auto; grid-row: auto; }
+  }
+}
+
+.link-button {
+  padding: 0.25rem;
+  font: inherit;
+  color: #b42318;
+  background: none;
+  border: 0;
+  text-decoration: underline;
+  cursor: pointer;
+}
+
+.summary {
+  display: grid;
+  gap: 1rem;
+  padding: 1.5rem;
+  background: $color-surface;
+  border-radius: $radius;
+
+  h2 { font-size: 1.3rem; }
+  ul { padding-inline-start: 1.2rem; }
+  dl > div { display: flex; justify-content: space-between; padding-block: 0.3rem; }
+  dl > div:last-child { font-weight: 700; border-top: 1px solid $color-border; }
+}

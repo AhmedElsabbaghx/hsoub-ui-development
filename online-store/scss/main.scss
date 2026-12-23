@@ -1,12 +1,5 @@
-@use "variables" as *;
-
-*, *::before, *::after { box-sizing: border-box; }
-
-body {
-  margin: 0;
-  font-family: system-ui, "Noto Sans Arabic", sans-serif;
-  line-height: 1.7;
-  color: $color-text;
-}
-
-// TODO: partials: header, footer, card, forms, cart
+@use "base";
+@use "layout";
+@use "components";
+@use "forms";
+@use "cart";

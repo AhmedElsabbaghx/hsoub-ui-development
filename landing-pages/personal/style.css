@@ -1,2 +1,41 @@
-/* TODO: layout and colors */
-/* TODO: small screens (media query) */
+:root {
+  --font: "Noto Naskh Arabic";
+  --text: #2a1a24;
+  --background: #ffffff;
+  --accent: #9d174d;
+}
+
+body { font-size: 1.15rem; }
+h1, h2, .cover { font-family: "Aref Ruqaa", var(--font), serif; }
+
+header { padding-block: 1.5rem 2rem; }
+h1 { font-size: clamp(3.2rem, 12vw, 7.5rem); line-height: 1.75; color: var(--accent); }
+.lead { font-size: 1.4rem; }
+.social { display: flex; gap: 1.5rem; margin-top: 1rem; }
+.social a { color: var(--accent); }
+
+h2 { font-size: 2.1rem; margin-bottom: 1rem; }
+.work { display: grid; gap: 2rem; }
+.work h3 { margin-top: 0.75rem; }
+.cover {
+  display: flex;
+  align-items: flex-end;
+  aspect-ratio: 3 / 4;
+  max-height: 26rem;
+  width: 100%;
+  padding: 1.5rem;
+  font-size: 2.6rem;
+  line-height: 1.4;
+  color: #fff;
+}
+.sea { background: linear-gradient(#f6c177 0 34%, #1f6f8b 34% 60%, #124559 60%); }
+.bread { background: radial-gradient(circle at 50% 36%, #f4d6a0 0 28%, #a4501f 28.5%); }
+.night { background: radial-gradient(circle at 26% 24%, #f7e7a9 0 11%, transparent 11.5%), #2b2150; }
+
+.about { max-width: 40rem; padding-block: 4rem; }
+footer { padding-block: 1.25rem; border-top: 1px solid #ead7e0; }
+
+@media (min-width: 48rem) {
+  header { padding-block: 2.5rem 3rem; }
+  .work { grid-template-columns: repeat(3, 1fr); }
+}

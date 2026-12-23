@@ -5,16 +5,42 @@
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>عربة الشراء</title>
   <meta name="description" content="المنتجات المختارة والمجموع.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Tajawal:wght@400;500;700;800&display=swap">
   <link rel="stylesheet" href="css/main.css">
   <script type="module" src="js/main.js"></script>
 </head>
 <body>
-  <!-- TODO: header: logo, nav, search, cart link with the number of items -->
-  <main>
-    <!-- TODO: #cart-items -->
-    <!-- TODO: #cart-total -->
-    <!-- TODO: link to checkout.html -->
+  <header class="site-header">
+    <div class="container site-header__bar">
+      <a class="logo" href="index.html">ركن</a>
+      <nav aria-label="القائمة الرئيسية">
+        <a href="index.html">الرئيسية</a>
+        <a href="search.html">البحث</a>
+        <a href="contact.html">تواصل معنا</a>
+      </nav>
+      <a class="cart-link" href="cart.html" aria-current="page">العربة <span class="cart-link__count" id="cart-count">0</span></a>
+    </div>
+  </header>
+
+  <main class="container page">
+    <h1>عربة الشراء</h1>
+    <div class="cart">
+      <div id="cart-items"></div>
+      <aside class="summary" id="cart-summary">
+        <h2>ملخص الطلب</h2>
+        <dl id="cart-total"></dl>
+        <a class="button" href="checkout.html">إتمام الطلب</a>
+      </aside>
+    </div>
   </main>
-  <!-- TODO: footer -->
+
+  <footer class="site-footer">
+    <div class="container site-footer__bar">
+      <p>متجر ركن، متجر خيالي لغرض التدريب.</p>
+      <p>التوصيل 50 جنيهًا، ومجاني للطلبات من 500 جنيه.</p>
+    </div>
+  </footer>
 </body>
 </html>

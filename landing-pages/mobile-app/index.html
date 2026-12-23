@@ -5,16 +5,54 @@
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>تطبيق خطوة</title>
   <meta name="description" content="صفحة تطبيق جوال لمتابعة المشي اليومي.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Baloo+Bhaijaan+2:wght@400;600;700&display=swap">
   <link rel="stylesheet" href="../shared/base.css">
   <link rel="stylesheet" href="style.css">
 </head>
 <body>
-  <!-- TODO: header -->
+  <header class="container">
+    <p class="brand">خطوة</p>
+  </header>
+
   <main>
-    <!-- TODO: hero with images/phone.svg -->
-    <!-- TODO: two store links (.store-link) -->
-    <!-- TODO: .features: three or more -->
+    <section class="hero container">
+      <div>
+        <h1>امشِ أكثر من غير أن تفكر في الأرقام</h1>
+        <p class="lead">يحسب خطواتك في الخلفية، ويقترح عليك مشوارًا قصيرًا في الوقت المناسب.</p>
+        <div class="stores">
+          <a class="store-link" href="#download">نسخة iPhone</a>
+          <a class="store-link" href="#download">نسخة Android</a>
+        </div>
+      </div>
+      <img src="images/phone.svg" alt="شاشة التطبيق: دائرة هدف اليوم ورسم بياني لخطوات الأسبوع" width="290" height="554">
+    </section>
+
+    <section class="container">
+      <h2>ماذا يفعل التطبيق؟</h2>
+      <div class="features">
+        <article>
+          <h3>هدف يناسبك</h3>
+          <p>يبدأ من متوسط خطواتك الحالي، ويزيد بالتدريج كل أسبوع.</p>
+        </article>
+        <article>
+          <h3>تذكير هادئ</h3>
+          <p>تنبيه واحد بعد الجلوس الطويل، ولا شيء بعد التاسعة مساءً.</p>
+        </article>
+        <article>
+          <h3>بياناتك على جهازك</h3>
+          <p>من غير حساب ومن غير إعلانات، ويمكنك مسح كل شيء بضغطة.</p>
+        </article>
+      </div>
+    </section>
+
+    <section class="download container" id="download">
+      <h2>قريبًا على المتاجر</h2>
+      <p>التطبيق تجريبي وغير متاح للتحميل حاليًا.</p>
+    </section>
   </main>
-  <!-- TODO: footer -->
+
+  <footer class="container">تطبيق خيالي لغرض التدريب.</footer>
 </body>
 </html>

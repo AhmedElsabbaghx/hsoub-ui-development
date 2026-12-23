@@ -5,15 +5,97 @@
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>حجز موعد</title>
   <meta name="description" content="نموذج حجز موعد في العيادة.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Almarai:wght@400;700;800&display=swap">
   <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.9/dist/css/bootstrap.rtl.min.css" integrity="sha384-fFMX5LqaHoT6olm8r/JTe3Dg4+vFEFXrVlhIo8IGs96iA+JhgKLLYwY4y2fHeyMY" crossorigin="anonymous">
+  <link rel="stylesheet" href="css/theme.css">
   <script defer src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.9/dist/js/bootstrap.bundle.min.js" integrity="sha384-WyOxWvTyr1QaMPfiPJSv76iReVthorl5uWlFtZPyK0IEB0hGzo9y5Bp9mYanr8Bu" crossorigin="anonymous"></script>
   <script type="module" src="js/main.js"></script>
 </head>
 <body>
-  <!-- TODO: navbar with a toggler -->
-  <main>
-    <!-- TODO: #booking-form: name, phone, service, date, visit type, notes -->
+  <nav class="navbar navbar-expand-lg bg-white border-bottom sticky-top">
+    <div class="container">
+      <a class="navbar-brand fw-bold text-primary" href="index.html">عيادة النور</a>
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#main-nav" aria-controls="main-nav" aria-expanded="false" aria-label="القائمة">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+      <div class="collapse navbar-collapse" id="main-nav">
+        <ul class="navbar-nav ms-auto">
+          <li class="nav-item"><a class="nav-link" href="index.html">الرئيسية</a></li>
+          <li class="nav-item"><a class="nav-link" href="index.html#services">الخدمات</a></li>
+          <li class="nav-item"><a class="nav-link" href="index.html#questions">الأسئلة الشائعة</a></li>
+          <li class="nav-item"><a class="nav-link active" aria-current="page" href="booking.html">حجز موعد</a></li>
+        </ul>
+      </div>
+    </div>
+  </nav>
+
+  <main class="py-5 bg-body-tertiary">
+    <div class="container">
+      <div class="row justify-content-center">
+        <div class="col-lg-8">
+          <h1 class="h2">حجز موعد</h1>
+          <p class="text-secondary">العيادة مغلقة يوم الجمعة.</p>
+          <div id="booking-alert" role="status"></div>
+          <form id="booking-form" class="needs-validation row g-3 bg-white rounded-4 shadow-sm p-3 p-md-4 mx-0" novalidate>
+            <div class="col-md-6">
+              <label class="form-label" for="name">الاسم</label>
+              <input class="form-control" id="name" name="name" autocomplete="name" required>
+              <div class="invalid-feedback">اكتب اسمك.</div>
+            </div>
+            <div class="col-md-6">
+              <label class="form-label" for="phone">رقم الهاتف</label>
+              <input class="form-control text-end" id="phone" name="phone" type="tel" dir="ltr" autocomplete="tel" placeholder="01012345678" required>
+              <div class="invalid-feedback">اكتب رقم هاتف مصريًا من 11 رقمًا.</div>
+            </div>
+            <div class="col-md-6">
+              <label class="form-label" for="service">الخدمة</label>
+              <select class="form-select" id="service" name="service" required>
+                <option value="">اختر الخدمة</option>
+                <option>كشف وتنظيف</option>
+                <option>حشو وعلاج عصب</option>
+                <option>تقويم الأسنان</option>
+                <option>تبييض الأسنان</option>
+                <option>أسنان الأطفال</option>
+                <option>تركيبات</option>
+              </select>
+              <div class="invalid-feedback">اختر الخدمة.</div>
+            </div>
+            <div class="col-md-6">
+              <label class="form-label" for="date">التاريخ</label>
+              <input class="form-control" id="date" name="date" type="date" required>
+              <div class="invalid-feedback">اختر يوم عمل من اليوم فصاعدًا، غير الجمعة.</div>
+            </div>
+            <fieldset class="col-12">
+              <legend class="fs-6">نوع الزيارة</legend>
+              <div class="form-check form-check-inline">
+                <input class="form-check-input" id="visit-first" name="visit" type="radio" value="زيارة أولى" checked>
+                <label class="form-check-label" for="visit-first">زيارة أولى</label>
+              </div>
+              <div class="form-check form-check-inline">
+                <input class="form-check-input" id="visit-follow" name="visit" type="radio" value="متابعة">
+                <label class="form-check-label" for="visit-follow">متابعة</label>
+              </div>
+            </fieldset>
+            <div class="col-12">
+              <label class="form-label" for="notes">ملاحظات (اختياري)</label>
+              <textarea class="form-control" id="notes" name="notes" rows="3"></textarea>
+            </div>
+            <div class="col-12">
+              <button class="btn btn-primary px-4" type="submit">تأكيد الحجز</button>
+            </div>
+          </form>
+        </div>
+      </div>
+    </div>
   </main>
-  <!-- TODO: footer -->
+
+  <footer class="bg-dark text-white-50 py-4">
+    <div class="container d-flex flex-column flex-md-row justify-content-between gap-2">
+      <p class="mb-0">عيادة النور لطب الأسنان، عيادة خيالية لغرض التدريب.</p>
+      <p class="mb-0">من السبت إلى الخميس، من 10 صباحًا إلى 9 مساءً</p>
+    </div>
+  </footer>
 </body>
 </html>

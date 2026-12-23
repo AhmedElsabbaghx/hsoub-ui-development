@@ -5,15 +5,40 @@
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>البحث</title>
   <meta name="description" content="البحث في منتجات المتجر.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Tajawal:wght@400;500;700;800&display=swap">
   <link rel="stylesheet" href="css/main.css">
   <script type="module" src="js/main.js"></script>
 </head>
 <body>
-  <!-- TODO: header: logo, nav, search, cart link with the number of items -->
-  <main>
-    <!-- TODO: search form -->
-    <!-- TODO: #results -->
+  <header class="site-header">
+    <div class="container site-header__bar">
+      <a class="logo" href="index.html">ركن</a>
+      <nav aria-label="القائمة الرئيسية">
+        <a href="index.html">الرئيسية</a>
+        <a href="search.html" aria-current="page">البحث</a>
+        <a href="contact.html">تواصل معنا</a>
+      </nav>
+      <a class="cart-link" href="cart.html">العربة <span class="cart-link__count" id="cart-count">0</span></a>
+    </div>
+  </header>
+
+  <main class="container page">
+    <h1>البحث</h1>
+    <form class="search" id="search-form" role="search">
+      <input name="q" type="search" aria-label="اسم المنتج أو التصنيف" placeholder="مثل: أقلام">
+      <button class="button" type="submit">بحث</button>
+    </form>
+    <p id="search-status" role="status"></p>
+    <div class="product-grid" id="results"></div>
   </main>
-  <!-- TODO: footer -->
+
+  <footer class="site-footer">
+    <div class="container site-footer__bar">
+      <p>متجر ركن، متجر خيالي لغرض التدريب.</p>
+      <p>التوصيل 50 جنيهًا، ومجاني للطلبات من 500 جنيه.</p>
+    </div>
+  </footer>
 </body>
 </html>

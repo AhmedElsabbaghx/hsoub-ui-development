@@ -1,19 +1,19 @@
 // Logic of the page, without touching the DOM.
 
-// nextTheme('light') -> 'dark', nextTheme('dark') -> 'light'
 export function nextTheme(theme) {
-  throw new Error('TODO: nextTheme');
+  return theme === 'dark' ? 'light' : 'dark';
 }
 
-// Hour 0-23: from 5 to 11 -> 'صباح الخير', any other hour -> 'مساء الخير'
+// Morning is from 5 to 11.
 export function greeting(hour) {
-  throw new Error('TODO: greeting');
+  return hour >= 5 && hour <= 11 ? 'صباح الخير' : 'مساء الخير';
 }
 
 // Error text by field name; an empty object means the form is valid.
-// - name: required
-// - email: something@domain.tld, without spaces
-// - message: at least 10 characters after trimming
 export function validateContact({ name, email, message }) {
-  throw new Error('TODO: validateContact');
+  const errors = {};
+  if (!name.trim()) errors.name = 'اكتب اسمك.';
+  if (!/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(email)) errors.email = 'اكتب بريدًا صحيحًا مثل name@example.com';
+  if (message.trim().length < 10) errors.message = 'اكتب رسالة من 10 حروف على الأقل.';
+  return errors;
 }

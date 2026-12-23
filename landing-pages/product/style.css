@@ -1,2 +1,39 @@
-/* TODO: layout and colors */
-/* TODO: small screens (media query) */
+:root {
+  --font: "Changa";
+  --text: #26303d;
+  --background: #fff6ee;
+  --accent: #c2410c;
+}
+
+header { display: flex; align-items: center; justify-content: space-between; padding-block: 1rem; }
+.brand { font-size: 1.7rem; font-weight: 700; color: var(--accent); }
+
+.hero { display: grid; gap: 1.5rem; padding-block: 1.5rem 3.5rem; }
+.hero img { justify-self: center; width: min(100%, 28rem); }
+h1 { font-size: clamp(2.1rem, 5.5vw, 3.8rem); }
+.lead { margin-block: 1rem; font-size: 1.2rem; }
+.price { font-size: 2rem; font-weight: 700; }
+.cta {
+  display: inline-block;
+  margin-top: 1rem;
+  padding: 0.7rem 2rem;
+  font-weight: 700;
+  color: #fff;
+  background: var(--accent);
+  border-radius: 3rem;
+  text-decoration: none;
+}
+.cta:hover { background: #9a3412; }
+
+.facts { padding-block: 3.5rem; color: #fff6ee; background: #26303d; }
+.features { display: grid; gap: 2rem; margin-top: 2rem; }
+.number { font-size: 2.2rem; font-weight: 700; line-height: 1.4; color: #fdba74; }
+
+.order { padding-block: 3.5rem; }
+.order p { max-width: 36rem; margin-top: 0.75rem; }
+footer { padding-block: 1.25rem; border-top: 1px solid #ecd8c6; }
+
+@media (min-width: 48rem) {
+  .hero { grid-template-columns: 1.1fr 1fr; align-items: center; min-height: 34rem; }
+  .features { grid-template-columns: repeat(3, 1fr); }
+}

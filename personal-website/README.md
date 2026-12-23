@@ -3,10 +3,9 @@
 Practice project for the "Web Development Basics" track: a personal website in plain HTML, CSS and
 JavaScript, with a dark theme and a contact form.
 
-**Status:** in progress; page skeletons and tests written, content, styles and scripts not finished yet.
+**Status:** done. The contact form checks the fields but does not send anything.
 
 ## Files
-- `PLAN.md` – what is planned.
 - `index.html`, `css/style.css` – the page.
 - `js/site.js` – theme, greeting and form rules. `js/main.js` – connects them to the page.
 - `test/` – page structure and form rules.

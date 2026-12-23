@@ -5,16 +5,61 @@
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>إتمام الطلب</title>
   <meta name="description" content="بيانات التوصيل والدفع عند الاستلام.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Tajawal:wght@400;500;700;800&display=swap">
   <link rel="stylesheet" href="css/main.css">
   <script type="module" src="js/main.js"></script>
 </head>
 <body>
-  <!-- TODO: header: logo, nav, search, cart link with the number of items -->
-  <main>
-    <!-- TODO: #checkout-form: name, phone, city, address -->
-    <!-- TODO: payment: cash on delivery -->
-    <!-- TODO: order summary -->
+  <header class="site-header">
+    <div class="container site-header__bar">
+      <a class="logo" href="index.html">ركن</a>
+      <nav aria-label="القائمة الرئيسية">
+        <a href="index.html">الرئيسية</a>
+        <a href="search.html">البحث</a>
+        <a href="contact.html">تواصل معنا</a>
+      </nav>
+      <a class="cart-link" href="cart.html">العربة <span class="cart-link__count" id="cart-count">0</span></a>
+    </div>
+  </header>
+
+  <main class="container page">
+    <h1>إتمام الطلب</h1>
+    <div class="cart" id="checkout">
+      <form class="form" id="checkout-form">
+        <div class="field">
+          <label for="name">الاسم</label>
+          <input id="name" name="name" autocomplete="name" required>
+        </div>
+        <div class="field">
+          <label for="phone">رقم الهاتف</label>
+          <input id="phone" name="phone" type="tel" dir="ltr" autocomplete="tel" pattern="01[0125][0-9]{8}" title="رقم مصري من 11 رقمًا، مثل 01012345678" placeholder="01012345678" required>
+        </div>
+        <div class="field">
+          <label for="city">المدينة</label>
+          <input id="city" name="city" autocomplete="address-level2" required>
+        </div>
+        <div class="field">
+          <label for="address">العنوان</label>
+          <input id="address" name="address" autocomplete="street-address" required>
+        </div>
+        <p class="note">الدفع نقدًا عند الاستلام.</p>
+        <button class="button" type="submit">تأكيد الطلب</button>
+      </form>
+      <aside class="summary">
+        <h2>ملخص الطلب</h2>
+        <ul id="order-items"></ul>
+        <dl id="order-total"></dl>
+      </aside>
+    </div>
   </main>
-  <!-- TODO: footer -->
+
+  <footer class="site-footer">
+    <div class="container site-footer__bar">
+      <p>متجر ركن، متجر خيالي لغرض التدريب.</p>
+      <p>التوصيل 50 جنيهًا، ومجاني للطلبات من 500 جنيه.</p>
+    </div>
+  </footer>
 </body>
 </html>

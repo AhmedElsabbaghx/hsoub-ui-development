@@ -5,16 +5,58 @@
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>سماعة موج</title>
   <meta name="description" content="صفحة منتج: سماعة لاسلكية بمميزاتها وسعرها.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Changa:wght@400;600;700&display=swap">
   <link rel="stylesheet" href="../shared/base.css">
   <link rel="stylesheet" href="style.css">
 </head>
 <body>
-  <!-- TODO: header -->
+  <header class="container">
+    <p class="brand">موج</p>
+    <a href="#features">المميزات</a>
+  </header>
+
   <main>
-    <!-- TODO: hero with images/headphones.svg and a buy link (.cta) -->
-    <!-- TODO: .features: three or more -->
-    <!-- TODO: .price -->
+    <section class="hero container">
+      <div>
+        <h1>اسمع التفاصيل، واترك الضوضاء خارجًا</h1>
+        <p class="lead">سماعة لاسلكية خفيفة بعزل للصوت، وبطارية تكفي أسبوع عمل كامل.</p>
+        <p class="price">1900 جنيه</p>
+        <a class="cta" href="#order">اطلب السماعة</a>
+      </div>
+      <img src="images/headphones.svg" alt="سماعة رأس لاسلكية برتقالية" width="460" height="460">
+    </section>
+
+    <section class="facts" id="features">
+      <div class="container">
+        <h2>مصممة ليوم طويل</h2>
+        <div class="features">
+          <article>
+            <p class="number">40 ساعة</p>
+            <h3>بطارية طويلة</h3>
+            <p>شحنة واحدة تكفي أسبوع عمل، وعشر دقائق شحن تكفي 4 ساعات.</p>
+          </article>
+          <article>
+            <p class="number">3 أوضاع</p>
+            <h3>عزل للضوضاء</h3>
+            <p>عزل كامل في المواصلات، أو جزئي في المكتب، أو إيقافه تمامًا.</p>
+          </article>
+          <article>
+            <p class="number">210 جرام</p>
+            <h3>وزن خفيف</h3>
+            <p>وسائد طرية قابلة للتغيير، تناسب من يلبس نظارة.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="order container" id="order">
+      <h2>التوصيل خلال ثلاثة أيام</h2>
+      <p>ضمان عامين، واسترجاع مجاني خلال 14 يومًا. الطلب غير متاح في هذه الصفحة التجريبية.</p>
+    </section>
   </main>
-  <!-- TODO: footer -->
+
+  <footer class="container">منتج خيالي لغرض التدريب.</footer>
 </body>
 </html>

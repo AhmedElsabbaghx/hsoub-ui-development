@@ -5,14 +5,51 @@
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>تواصل معنا</title>
   <meta name="description" content="نموذج التواصل مع المتجر.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Tajawal:wght@400;500;700;800&display=swap">
   <link rel="stylesheet" href="css/main.css">
   <script type="module" src="js/main.js"></script>
 </head>
 <body>
-  <!-- TODO: header: logo, nav, search, cart link with the number of items -->
-  <main>
-    <!-- TODO: contact form: name, email, message -->
+  <header class="site-header">
+    <div class="container site-header__bar">
+      <a class="logo" href="index.html">ركن</a>
+      <nav aria-label="القائمة الرئيسية">
+        <a href="index.html">الرئيسية</a>
+        <a href="search.html">البحث</a>
+        <a href="contact.html" aria-current="page">تواصل معنا</a>
+      </nav>
+      <a class="cart-link" href="cart.html">العربة <span class="cart-link__count" id="cart-count">0</span></a>
+    </div>
+  </header>
+
+  <main class="container page">
+    <h1>تواصل معنا</h1>
+    <p>سؤال عن منتج أو طلب؟ اكتب لنا، ونرد خلال يوم عمل.</p>
+    <form class="form" id="contact-form">
+      <div class="field">
+        <label for="name">الاسم</label>
+        <input id="name" name="name" autocomplete="name" required>
+      </div>
+      <div class="field">
+        <label for="email">البريد الإلكتروني</label>
+        <input id="email" name="email" type="email" dir="ltr" autocomplete="email" required>
+      </div>
+      <div class="field">
+        <label for="message">الرسالة</label>
+        <textarea id="message" name="message" rows="6" minlength="10" required></textarea>
+      </div>
+      <button class="button" type="submit">إرسال</button>
+      <p id="contact-status" role="status"></p>
+    </form>
   </main>
-  <!-- TODO: footer -->
+
+  <footer class="site-footer">
+    <div class="container site-footer__bar">
+      <p>متجر ركن، متجر خيالي لغرض التدريب.</p>
+      <p>التوصيل 50 جنيهًا، ومجاني للطلبات من 500 جنيه.</p>
+    </div>
+  </footer>
 </body>
 </html>

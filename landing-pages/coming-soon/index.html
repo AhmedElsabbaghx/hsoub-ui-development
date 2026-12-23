@@ -5,17 +5,36 @@
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>قريبًا</title>
   <meta name="description" content="صفحة قريبًا الانطلاق مع عد تنازلي واشتراك بالبريد.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Alexandria:wght@400;600;700&display=swap">
   <link rel="stylesheet" href="../shared/base.css">
   <link rel="stylesheet" href="style.css">
   <script type="module" src="main.js"></script>
 </head>
 <body>
-  <!-- TODO: header -->
-  <main>
-    <!-- TODO: h1 and short text -->
-    <!-- TODO: #countdown: days, hours, minutes, seconds -->
-    <!-- TODO: email form -->
+  <main class="container">
+    <p class="brand">مدار</p>
+    <h1>نظّم يومك كله من مكان واحد</h1>
+    <p class="lead">تطبيق عربي للمهام والمواعيد، ينطلق في 1 مارس 2027.</p>
+
+    <dl id="countdown" role="timer" aria-label="الوقت المتبقي على الانطلاق">
+      <div><dd data-unit="days">0</dd><dt>يوم</dt></div>
+      <div><dd data-unit="hours">0</dd><dt>ساعة</dt></div>
+      <div><dd data-unit="minutes">0</dd><dt>دقيقة</dt></div>
+      <div><dd data-unit="seconds">0</dd><dt>ثانية</dt></div>
+    </dl>
+
+    <form id="notify">
+      <label for="email">أخبرني عند الانطلاق</label>
+      <div class="row">
+        <input id="email" name="email" type="email" dir="ltr" autocomplete="email" placeholder="name@example.com" required>
+        <button type="submit">اشترك</button>
+      </div>
+      <p id="notify-status" role="status"></p>
+    </form>
   </main>
-  <!-- TODO: footer -->
+
+  <footer class="container">تطبيق خيالي لغرض التدريب.</footer>
 </body>
 </html>

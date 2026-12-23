@@ -1,2 +1,54 @@
-/* TODO: layout and colors */
-/* TODO: small screens (media query) */
+:root {
+  --font: "Noto Sans Arabic";
+  --text: #17263a;
+  --background: #ffffff;
+  --navy: #12304f;
+  --gold: #e5b95c;
+}
+
+h1, h2, .brand { font-family: "El Messiri", var(--font), sans-serif; }
+
+header { color: #fff; background: var(--navy); }
+.bar { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 0.25rem 2rem; padding-block: 0.75rem; }
+.brand { font-size: 1.8rem; font-weight: 700; color: var(--gold); }
+nav { display: flex; gap: 1.5rem; }
+nav a { text-decoration: none; }
+nav a:hover { color: var(--gold); }
+
+.hero {
+  color: #fff;
+  background:
+    linear-gradient(245deg, transparent 62%, rgb(229 185 92 / 0.16) 62% 74%, rgb(229 185 92 / 0.3) 74%),
+    var(--navy);
+}
+.hero .container { padding-block: 4rem 5rem; }
+h1 { max-width: 13em; font-size: clamp(2.1rem, 5.5vw, 3.8rem); }
+.hero p { max-width: 34rem; margin-block: 1rem 2rem; font-size: 1.15rem; }
+.button {
+  display: inline-block;
+  padding: 0.65rem 1.8rem;
+  font-weight: 600;
+  color: var(--navy);
+  background: var(--gold);
+  text-decoration: none;
+}
+
+h2 { font-size: 2rem; }
+#services, #team, #contact { padding-block: 4rem; }
+.services { display: grid; gap: 2rem; margin-top: 1.5rem; }
+.services article { padding-top: 1.25rem; border-top: 3px solid var(--gold); }
+
+.tinted { background: #f3f6fa; }
+.team { display: grid; gap: 1.25rem; padding: 0; margin-top: 1.5rem; list-style: none; }
+.team strong, .team span { display: block; }
+.team strong { font-size: 1.15rem; }
+.team span { color: #52647a; }
+
+.contact { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 1.5rem; }
+footer { padding-block: 1.25rem; border-top: 1px solid #dbe3ec; }
+
+@media (min-width: 48rem) {
+  .hero .container { padding-block: 7rem 8rem; }
+  .services { grid-template-columns: repeat(3, 1fr); }
+  .team { grid-template-columns: repeat(4, 1fr); }
+}

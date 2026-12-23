@@ -30,8 +30,7 @@ export function checkPage(name, url) {
       if (/^(https?:|mailto:|tel:)/.test(link)) continue;
       const [path, id] = link.split('#');
       const file = path.split('?')[0];
-      // css/main.css of the store is built by Sass
-      if (file && file !== 'css/main.css') assert.ok(existsSync(new URL(file, url)), `file not found: ${link}`);
+      if (file) assert.ok(existsSync(new URL(file, url)), `file not found: ${link}`);
       if (!file && id) assert.ok(page.getElementById(id), `section not found: ${link}`);
     }
     for (const field of page.querySelectorAll('input, select, textarea')) {

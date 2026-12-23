@@ -1,2 +1,38 @@
-/* TODO: layout and colors */
-/* TODO: small screens (media query) */
+:root {
+  --font: "Baloo Bhaijaan 2";
+  --text: #10331f;
+  --background: #effaf4;
+  --accent: #15803d;
+}
+
+header { padding-block: 1rem; }
+.brand { font-size: 1.8rem; font-weight: 700; color: var(--accent); }
+
+.hero { display: grid; justify-items: center; gap: 2.5rem; padding-block: 1rem 3rem; }
+.hero img { width: 13rem; }
+h1 { font-size: clamp(2.3rem, 6vw, 4rem); line-height: 1.25; }
+.lead { max-width: 32rem; margin-block: 1rem 1.75rem; font-size: 1.25rem; }
+.stores { display: flex; flex-wrap: wrap; gap: 0.75rem; }
+.store-link {
+  padding: 0.6rem 1.6rem;
+  font-weight: 600;
+  color: #fff;
+  background: var(--text);
+  border-radius: 1rem;
+  text-decoration: none;
+}
+.store-link:hover { background: var(--accent); }
+
+h2 { font-size: 2rem; }
+.features { display: grid; gap: 1rem; margin-top: 1.25rem; }
+.features article { padding: 1.5rem; background: #fff; border-radius: 1.5rem; }
+.features h3 { font-size: 1.35rem; color: var(--accent); }
+
+.download { margin-block: 3rem; padding: 2.5rem 1.5rem; text-align: center; color: #fff; background: var(--accent); border-radius: 2rem; }
+footer { padding-block: 0 1.5rem; }
+
+@media (min-width: 48rem) {
+  .hero { grid-template-columns: 1.4fr 1fr; justify-items: start; align-items: center; }
+  .hero img { width: 18rem; justify-self: center; }
+  .features { grid-template-columns: repeat(3, 1fr); }
+}

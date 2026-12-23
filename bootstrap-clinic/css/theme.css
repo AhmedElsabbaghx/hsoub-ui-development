@@ -1,0 +1,7 @@
+/* Arabic font over the Bootstrap default. */
+:root {
+  --bs-body-font-family: "Almarai", system-ui, sans-serif;
+  --bs-body-line-height: 1.7;
+}
+
+h1 { text-wrap: balance; }

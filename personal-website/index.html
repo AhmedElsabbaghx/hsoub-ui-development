@@ -5,18 +5,103 @@
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>الموقع الشخصي</title>
   <meta name="description" content="موقع شخصي: نبذة ومهارات ومشاريع وطريقة التواصل.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans+Arabic:wght@400;600;700&display=swap">
   <link rel="stylesheet" href="css/style.css">
   <script type="module" src="js/main.js"></script>
 </head>
 <body>
-  <!-- TODO: header with nav links to the sections, and #theme-toggle button -->
-  <main>
-    <!-- TODO: intro: h1, short text, picture (images/avatar.svg) -->
-    <!-- TODO: #about -->
-    <!-- TODO: #skills: list -->
-    <!-- TODO: #projects: three articles or more -->
-    <!-- TODO: #contact: form with name, email, message -->
+  <header class="site-header">
+    <div class="container bar">
+      <a class="logo" href="#top">أحمد</a>
+      <nav aria-label="أقسام الصفحة">
+        <a href="#about">نبذة</a>
+        <a href="#skills">المهارات</a>
+        <a href="#projects">المشاريع</a>
+        <a href="#contact">التواصل</a>
+      </nav>
+      <button id="theme-toggle" type="button">الوضع الغامق</button>
+    </div>
+  </header>
+
+  <main id="top">
+    <section class="intro container">
+      <div>
+        <p id="greeting" class="greeting">أهلًا بك</p>
+        <h1>أنا أحمد، أبني واجهات ويب واضحة وسهلة الاستخدام</h1>
+        <p class="lead">أحوّل الفكرة إلى صفحة مرتبة تعمل على الجوال والحاسوب، بكود بسيط يسهل تعديله.</p>
+        <a class="button" href="#projects">شاهد المشاريع</a>
+      </div>
+      <img src="images/avatar.svg" alt="" width="260" height="260">
+    </section>
+
+    <section id="about" class="container">
+      <h2>نبذة</h2>
+      <p class="text">أتعلم تطوير واجهات المستخدم بالتطبيق: أبدأ من هيكل الصفحة، ثم التنسيق، ثم التفاعل. أهتم بالصفحات العربية من اليمين إلى اليسار، وبأن يصل الزائر إلى ما يريده من أول نظرة.</p>
+    </section>
+
+    <section id="skills" class="container">
+      <h2>المهارات</h2>
+      <ul class="skills">
+        <li>هيكلة الصفحات بـ HTML</li>
+        <li>التنسيق المتجاوب بـ CSS</li>
+        <li>التفاعل بـ JavaScript</li>
+        <li>مكتبة Bootstrap</li>
+        <li>معالجة التنسيقات بـ Sass</li>
+      </ul>
+    </section>
+
+    <section id="projects" class="container">
+      <h2>المشاريع</h2>
+      <div class="projects">
+        <article class="project">
+          <p class="tag" dir="ltr">Bootstrap</p>
+          <h3>موقع عيادة</h3>
+          <p>موقع من صفحتين بمكتبة Bootstrap، فيه نموذج حجز يتحقق من الموعد ورقم الهاتف.</p>
+          <a href="../bootstrap-clinic/">عرض موقع عيادة</a>
+        </article>
+        <article class="project">
+          <p class="tag" dir="ltr">HTML / CSS</p>
+          <h3>صفحات هبوط</h3>
+          <p>خمس صفحات لمنتجات وشركات مختلفة، لكل صفحة ألوانها وتخطيطها.</p>
+          <a href="../landing-pages/">عرض صفحات هبوط</a>
+        </article>
+        <article class="project">
+          <p class="tag" dir="ltr">Sass / JavaScript</p>
+          <h3>متجر إلكتروني</h3>
+          <p>واجهة متجر أدوات مكتبية، بعربة شراء وبحث وإتمام طلب.</p>
+          <a href="../online-store/">عرض متجر إلكتروني</a>
+        </article>
+      </div>
+    </section>
+
+    <section id="contact" class="container">
+      <h2>التواصل</h2>
+      <form id="contact-form" novalidate>
+        <div class="field">
+          <label for="name">الاسم</label>
+          <input id="name" name="name" autocomplete="name" aria-describedby="name-error">
+          <p class="error" id="name-error"></p>
+        </div>
+        <div class="field">
+          <label for="email">البريد الإلكتروني</label>
+          <input id="email" name="email" type="email" dir="ltr" autocomplete="email" aria-describedby="email-error">
+          <p class="error" id="email-error"></p>
+        </div>
+        <div class="field wide">
+          <label for="message">الرسالة</label>
+          <textarea id="message" name="message" rows="5" aria-describedby="message-error"></textarea>
+          <p class="error" id="message-error"></p>
+        </div>
+        <button class="button" type="submit">إرسال</button>
+        <p id="form-status" role="status"></p>
+      </form>
+    </section>
   </main>
-  <!-- TODO: footer -->
+
+  <footer class="container">
+    <p>موقع شخصي مبني بـ HTML و CSS و JavaScript من غير مكتبات.</p>
+  </footer>
 </body>
 </html>

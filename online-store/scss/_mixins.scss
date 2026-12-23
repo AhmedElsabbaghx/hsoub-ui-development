@@ -1,4 +1,12 @@
-// from(tablet) and from(desktop), using the $breakpoints map in _variables.scss
+@use "sass:map";
+@use "variables" as *;
+
+// @include from(tablet) { ... } applies from that breakpoint and up.
 @mixin from($name) {
-  @error "TODO: from mixin";
+  @if not map.has-key($breakpoints, $name) {
+    @error "Unknown breakpoint: #{$name}";
+  }
+  @media (min-width: map.get($breakpoints, $name)) {
+    @content;
+  }
 }

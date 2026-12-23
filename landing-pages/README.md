@@ -3,10 +3,9 @@
 Practice project for the "Landing Pages" track: five responsive landing pages, for fictional products
 and companies.
 
-**Status:** in progress; page skeletons and tests written, content, styles and scripts not finished yet.
+**Status:** done.
 
 ## Files
-- `PLAN.md` – what is planned.
 - `coming-soon/`, `product/`, `company/`, `mobile-app/`, `personal/` – one page each.
 - `shared/base.css` – styles used by all of them.
 - `test/` – parts of each page and the countdown.
