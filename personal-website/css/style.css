@@ -1,0 +1,27 @@
+:root {
+  --color-text: #1f2933;
+  --color-background: #ffffff;
+  --color-accent: #2563eb;
+  --space: 1rem;
+}
+
+[data-theme="dark"] {
+  --color-text: #e5e9f0;
+  --color-background: #12161c;
+  --color-accent: #7aa2ff;
+}
+
+*, *::before, *::after { box-sizing: border-box; }
+
+body {
+  margin: 0;
+  font-family: system-ui, "Noto Sans Arabic", sans-serif;
+  line-height: 1.7;
+  color: var(--color-text);
+  background: var(--color-background);
+}
+
+/* TODO: header and nav (flex) */
+/* TODO: projects (grid) */
+/* TODO: contact form */
+/* TODO: small screens (media query) */

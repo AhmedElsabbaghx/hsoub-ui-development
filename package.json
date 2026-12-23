@@ -1,0 +1,16 @@
+{
+  "name": "hsoub-ui-development",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "test": "node --test \"*/test/*.test.js\"",
+    "start": "python3 -m http.server 8000",
+    "sass": "sass --no-source-map online-store/scss/main.scss online-store/css/main.css",
+    "sass:watch": "sass --watch --no-source-map online-store/scss/main.scss online-store/css/main.css"
+  },
+  "devDependencies": {
+    "node-html-parser": "^9.0.23",
+    "sass": "^2.3.0"
+  }
+}

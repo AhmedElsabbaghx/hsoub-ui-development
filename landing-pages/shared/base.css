@@ -1,0 +1,15 @@
+/* Shared by the five pages. Each page adds its own style.css. */
+*, *::before, *::after { box-sizing: border-box; }
+
+body {
+  margin: 0;
+  font-family: system-ui, "Noto Sans Arabic", sans-serif;
+  line-height: 1.7;
+}
+
+img { max-width: 100%; height: auto; }
+
+.container {
+  width: min(100% - 2rem, 70rem);
+  margin-inline: auto;
+}
